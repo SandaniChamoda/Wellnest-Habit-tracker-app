@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Wellness Circle Background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.2"
+        android:pathData="M100,100m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0"/>
+    
+    <!-- Heart Shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,140 C85,125 60,105 60,85 C60,70 70,60 85,60 C92,60 98,63 100,68 C102,63 108,60 115,60 C130,60 140,70 140,85 C140,105 115,125 100,140 Z"/>
+    
+    <!-- Sparkles -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M70,50 L72,55 L77,53 L72,58 L74,63 L70,58 L66,63 L68,58 L63,53 L68,55 Z"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M130,50 L132,55 L137,53 L132,58 L134,63 L130,58 L126,63 L128,58 L123,53 L128,55 Z"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M150,100 L152,105 L157,103 L152,108 L154,113 L150,108 L146,113 L148,108 L143,103 L148,105 Z"/>
+    
+    <!-- Plus Signs -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M50,100 L50,100"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M45,100 L55,100"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M50,95 L50,105"/>
+</vector>

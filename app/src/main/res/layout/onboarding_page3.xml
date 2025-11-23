@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="32dp"
+    android:background="@color/onboardingBlue">
+
+    <TextView
+        android:id="@+id/btn_skip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Skip"
+        android:textColor="@color/blueAccent"
+        android:textSize="16sp"
+        android:gravity="end"
+        android:padding="16dp" />
+
+    <!-- Centered content container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:src="@drawable/onboarding_goal"
+            android:tint="@color/bluePrimary"
+            android:tintMode="src_in"
+            android:contentDescription="Achieve goals illustration" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Achieve Your Goals"
+            android:textColor="@color/blueDark"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textAlignment="center" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Build lasting habits, stay motivated, and become the best version of yourself"
+            android:textColor="@color/blueDark"
+            android:textSize="16sp"
+            android:textAlignment="center"
+            android:alpha="0.9" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_get_started"
+            android:layout_width="200dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="20dp"
+            android:text="Get Started"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:cornerRadius="24dp"
+            android:backgroundTint="@color/bluePrimary"
+            android:textColor="@color/white" />
+    </LinearLayout>
+</LinearLayout>
+

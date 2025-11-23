@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash Screen Theme for Android 12+ (API 31+) -->
+    <style name="Theme.WellnessHub.Splash" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Android 12+ Splash Screen API -->
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_wellness_logo</item>
+        <item name="android:windowSplashScreenBackground">@color/white</item>
+        
+        <!-- Keep status bar consistent -->
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>

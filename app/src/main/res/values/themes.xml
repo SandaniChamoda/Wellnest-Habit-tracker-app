@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme - Light Mode -->
+    <style name="Theme.WellnessHub" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Primary brand color (purple) -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorSecondaryVariant">@color/colorAccent</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Status bar for light -->
+        <item name="android:statusBarColor">@color/colorSurface</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Light Background colors -->
+        <item name="android:windowBackground">@color/colorSurface</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorText</item>
+
+        <!-- Light Text colors -->
+        <item name="android:textColorPrimary">@color/colorText</item>
+        <item name="android:textColorSecondary">@color/colorTextSecondary</item>
+    </style>
+
+    <!-- Splash Screen Theme (Light) -->
+    <style name="Theme.WellnessHub.Splash" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Keep status bar consistent -->
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+    <!-- Onboarding Theme with solid blue background and white status bar content -->
+    <style name="Theme.WellnessHub.Onboarding" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/onboardingBlue</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/onboardingBlue</item>
+    </style>
+</resources>

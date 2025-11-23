@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="progress_screen_padding">20dp</dimen>
+    <dimen name="chart_height">200dp</dimen>
+    <dimen name="progress_card_radius">16dp</dimen>
+    <dimen name="progress_card_padding">16dp</dimen>
+    <dimen name="section_margin_top">24dp</dimen>
+    <dimen name="stat_card_min_height">96dp</dimen>
+    <dimen name="list_item_margin">12dp</dimen>
+    <dimen name="list_item_padding">16dp</dimen>
+</resources>

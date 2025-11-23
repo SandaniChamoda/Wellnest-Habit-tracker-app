@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tv_settings_title" type="id" />
+    <item name="tv_profile_header" type="id" />
+    <item name="tv_profile_hint" type="id" />
+    <item name="btn_edit_profile" type="id" />
+</resources>

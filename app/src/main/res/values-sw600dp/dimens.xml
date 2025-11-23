@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="progress_screen_padding">32dp</dimen>
+    <dimen name="chart_height">260dp</dimen>
+    <dimen name="progress_card_radius">20dp</dimen>
+    <dimen name="progress_card_padding">20dp</dimen>
+</resources>

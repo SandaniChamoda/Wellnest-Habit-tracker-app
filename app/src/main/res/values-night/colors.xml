@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Colors -->
+    <color name="darkBackground">#121212</color>
+    <color name="darkSurface">#1E1E1E</color>
+    <color name="darkCard">#2C2C2C</color>
+    
+    <!-- Dark Theme Text Colors -->
+    <color name="darkText">#E0E0E0</color>
+    <color name="darkTextSecondary">#B0B0B0</color>
+    
+    <!-- Override light colors for dark theme -->
+    <color name="colorSurface">#0A0E1A</color>
+    <color name="colorCard">#1A1F2E</color>
+    <color name="colorText">#E8EAF6</color>
+    <color name="colorTextSecondary">#8B92A8</color>
+</resources>
